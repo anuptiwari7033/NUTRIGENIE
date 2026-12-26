@@ -96,7 +96,7 @@ Now working perfectly:
 
 ## 📝 API Key Info
 
-**Your API Key**: `AIzaSyAqW4jbJT3WC1Mvzf7b5tsArwHRUgIIXXU`  
+**Your API Key**: `your_gemini_api_key`  
 **Status**: ✅ Valid and working  
 **Rate Limits**: 60 requests/min, 1500 requests/day (Free tier)
 
