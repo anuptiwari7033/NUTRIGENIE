@@ -83,6 +83,7 @@ PORT=3001
 MONGODB_URI=mongodb://localhost:27017/nutrigenie
 JWT_SECRET=your_super_secret_jwt_key
 NODE_ENV=development
+GEMINI_API_KEY=your_gemini_api_key
 ```
 
 4. Start MongoDB (if running locally):
@@ -118,7 +119,7 @@ npm install
 npm start
 ```
 
-Frontend will open at `http://localhost:3001`
+Frontend will open at `http://localhost:3000`
 
 ## 📚 API Endpoints
 
